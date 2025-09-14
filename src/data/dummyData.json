@@ -1,0 +1,7 @@
+
+[
+  { "id": 1, "title": "React Basics", "description": "Learn the fundamentals of React." },
+  { "id": 2, "title": "Advanced React", "description": "Dive deeper into hooks and context." },
+  { "id": 3, "title": "UI/UX Design", "description": "Understand design principles for better UI." },
+  { "id": 4, "title": "Animations", "description": "Make your UI lively with animations." }
+]
